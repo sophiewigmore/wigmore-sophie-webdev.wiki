@@ -1,1 +1,1 @@
-[[Blank Diagram.jpg]]
+[[Blank Diagram.pdf]]
