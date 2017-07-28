@@ -15,4 +15,5 @@ Genome Types group different types of species, or areas of study together.
 Lab Portfolios contain the different genome types/genomic data, and are linked to Professors pages.
 
 Professors have the Lab Portfolios that contain the different genomic data uploaded by researchers. 
+
 Professors can leave comments, delete, or edit uploads on student/researcher uploads.
