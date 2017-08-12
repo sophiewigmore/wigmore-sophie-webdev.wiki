@@ -1,4 +1,4 @@
-Link To Test: https://wigmore-sophie-webdev.herokuapp.com/project/index.html#!/
+Link To Test: https://wigmore-sophie-webdev-project.herokuapp.com/project/index.html#!/
 
 To use test:
 Go to the heroku app listed above.
