@@ -8,4 +8,4 @@ Additionally, logged in users will be able to follow other users, and look at th
 
 Currently, a user can register or login, and has a profile page, but does not yet have the capability to save articles, and have them appear on their profile.
 Also, any user can search for articles, and look at the details page.
-More functionality will be added soon, due to the close proximity of Assignment 5, the complete requirements couldn't be complete yet. 
+More functionality will be added soon, due to the close proximity of Assignment 5, the complete requirements couldn't be complete yet. Code is on github, but does not appear on heroku as it was causing errors with Assignment 5 that is currently being graded.
