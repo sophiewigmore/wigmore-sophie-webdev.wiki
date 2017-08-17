@@ -5,8 +5,8 @@ I am currently taking summer classes, and I just finished up my first co-op at E
 
 The purpose of this repository is for the Web Development course I am taking.
 
-Heroku Hosted Environment link: http://wigmore-sophie-webdev.herokuapp.com/
+Heroku Hosted Environment link: http://wigmore-sophie-webdev-project.herokuapp.com/
 
-Link to project: http://wigmore-sophie-webdev-project.herokuapp.com/project
+Link to project: http://wigmore-sophie-webdev-project.herokuapp.com/
 
 Link to assignment: http://wigmore-sophie-webdev.herokuapp.com/assignment/index.html
