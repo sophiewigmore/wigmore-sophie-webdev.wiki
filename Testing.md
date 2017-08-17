@@ -46,4 +46,5 @@ On any article with comments, an admin can delete a user's comments.
 
 
 **11. An admin removes a user**
+
 On the admin page, with the list of users, an admin can delete any user from here. Additionally, if an admin clicks on the edit button on the admin page, and goes to a user's editable page, the admin can delete the user with the button that is under the User Data tab.
